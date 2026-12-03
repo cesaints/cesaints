@@ -2,62 +2,50 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/profile-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-  <img src="./assets/profile-light.svg" alt="" width="100%">
+  <img src="./assets/profile-light.svg" alt="Carlos Eduardo — software engineering and cybersecurity" width="100%">
 </picture>
 
 # Carlos Eduardo
 
-I'm a **software engineer and architect**, currently working at **CBOO**.
-I work across software design, APIs and product interfaces, with a particular
-interest in how systems behave at their boundaries.
+### Software engineering mindset. Cybersecurity focus.
 
-I'm looking for my **first junior penetration testing or offensive security
-opportunity**. I'm also open to **remote software engineering, architecture
-and development roles**.
+> Understand the system. Question assumptions. Turn evidence into action.
 
-My [portfolio](https://cesaints.dev/en) brings together my background,
-sanitized case studies and visual demonstrations with fictional data.
+I'm a software engineer and architect at **CBOO**, building on my background in applications, APIs and product development to pursue a career in cybersecurity. I'm especially interested in the places where systems make decisions: access control, business logic, data flows and the boundaries between users and services.
 
-## Selected public work
+**I'm open to joining a company in a junior penetration testing, offensive security or application security role**, where I can contribute my engineering perspective, learn from an experienced team and grow through hands-on work. I'm also open to remote software engineering opportunities with a strong security focus.
 
-Two repositories offer a focused starting point for reviewing my work.
-Each has a specific scope and visible limitations.
+[Explore my portfolio](https://cesaints.dev/en) · [Connect on LinkedIn](https://www.linkedin.com/in/carlossaints/) · [Email me](mailto:cesaints.engineer@gmail.com)
 
-### [NexusData](https://github.com/cesaints/nexusdata)
+---
 
-An asynchronous data-processing project using **FastAPI, Celery, RabbitMQ
-and PostgreSQL**. Designed around tenant-scoped processing, idempotency and
-signed webhooks. The processing adapter is currently a mock. See the
-repository README for implementation details and current project status.
+## What I bring
 
-### [Marketing Digital](https://github.com/cesaints/marketing-digital)
+- **A builder's perspective:** experience in software architecture, application development, APIs and product delivery helps me understand how systems are designed and where assumptions can fail.
+- **A security-first curiosity:** I'm developing my offensive security and investigation skills through ongoing study, with an interest in authorized, clearly scoped assessments.
+- **Clarity that supports action:** I value evidence, well-defined scope and reports that help technical teams understand and prioritize what needs attention.
 
-A **Next.js and TypeScript MVP** for simulating ROI, ROAS and CAC from supplied
-inputs. Products and simulations persist in the browser; live advertising
-analytics are not integrated. The figures are calculations based on the
-user's assumptions, not measured campaign results.
+## Selected work
 
-These projects show different concerns: processing work across services,
-and making business calculations understandable in an interface. My other
-repositories document learning exercises and experiments.
+**[Security case studies & portfolio](https://cesaints.dev/en)**  
+Explore my background and sanitized case studies, including work around authorization, business logic and data isolation. Visual demonstrations use fictional data; the case studies describe their own scope and limitations.
 
-## Security, in progress
+**[NexusData](https://github.com/cesaints/nexusdata)**  
+An asynchronous data-processing project built with FastAPI, Celery, RabbitMQ and PostgreSQL. Its design explores tenant-scoped processing, idempotency and signed webhooks. The processing adapter is currently a mock.
 
-I'm studying **Solyd ONE**, **curso.dev** and **Angela Yu's Python bootcamp**. Both are
-in progress. I'm strengthening my Python foundations while building the
-knowledge for an entry-level offensive security role.
+**[Marketing Digital](https://github.com/cesaints/marketing-digital)**  
+A Next.js and TypeScript MVP for exploring business metrics through simulations. Results are calculated from user-provided assumptions, and live advertising analytics are not integrated.
 
-I'm interested in scoped, evidence-based testing and clear reports that
-engineering teams can act on. I want to connect my software background
-with a disciplined approach to understanding and testing trust boundaries.
+## Building toward SynapSec
 
-## Background and contact
+I'm developing **SynapSec**, a cybersecurity venture in its early stages, around a simple idea: make security findings understandable and useful. The intended approach brings together authorized assessment, clear reporting and support for prioritizing remediation, with scope agreed for each engagement.
 
-The [public career timeline](https://cesaints.dev/en/career) gives the wider
-context without tying private systems to named companies.
+## Currently learning
 
-**Portuguese:** native. **English:** intermediate.
+I'm studying **Solyd ONE**, **Formação Foco em SEC** and Python while developing my foundations in offensive security and cyber investigation. My goal is to turn that learning into practical, responsible work alongside people who care about thoughtful security.
 
-For opportunities or a conversation about my work, contact me on
-[LinkedIn](https://www.linkedin.com/in/carlossaints/) or by
-[email](mailto:cesaints.engineer@gmail.com).
+**Languages:** Portuguese (native) · English (intermediate)
+
+---
+
+**Looking for someone who understands how software is built and is committed to learning how to protect it? Let's connect.**
